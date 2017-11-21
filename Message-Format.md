@@ -1,4 +1,4 @@
-Message is the class of the transmission unit in the project. Each message object consists of four objects:
+**Message** is the class of the transmission unit in the project. Each message object consists of four objects:
 
 * respective a username (String)
 * message ID (int)

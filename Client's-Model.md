@@ -19,4 +19,4 @@ To which layer it will be drawn is determined by the CanvasInteraction. The Cont
 
 ***
 ### AdminInteraction
-This class needs to be initialized with a Network module object. The “AdminInteraction” class includes the method that creates and sends the message carried with the message handlers.  This class serves all kinds of Messages except the DRAW_OPERATION type. Served message types related with create a new canvas, load a canvas, save and save as, close. “AdminInteraction” is used by both button event handler and the background timer thread.
+This class needs to be initialized with a Network module object. The “AdminInteraction” class includes the method that creates and sends the message carried with the message handlers.  This class serves all kinds of Messages except the _DRAW_OPERATION_ type. Served message types related with create a new canvas, load a canvas, save and save as, close. “AdminInteraction” is used by both button event handler and the background timer thread.
